@@ -1,0 +1,21 @@
+name: seojet
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - seo
+    - marketing
+    - remote
+about:
+  title: SEOJet
+  description: Live SEO, keyword research, backlink, crawlability, site health, and AI visibility insights
+  icon: https://tryseojet.web.app/android-chrome-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://tryseojet-backend.vercel.app/api/mcp
+oauth:
+  - provider: seojet
+    secret: seojet.personal_access_token
+    env: SEOJET_PERSONAL_ACCESS_TOKEN
